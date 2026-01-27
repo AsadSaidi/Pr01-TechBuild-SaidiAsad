@@ -10,7 +10,7 @@ const hardwareStore = useHardwareStore()
 const buildStore = useBuildStore()
 
 onMounted(() => {
-  hardwareStore.loadHardware()
+  hardwareStore.carregarHardware()
 })
 </script>
 
